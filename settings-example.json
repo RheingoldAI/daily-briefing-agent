@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "mcp__m365-calendar__*",
+      "mcp__m365-mail__*",
+      "mcp__m365-teams__*"
+    ]
+  }
+}
